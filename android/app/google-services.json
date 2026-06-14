@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "650680933004",
+    "project_id": "fooddeliveryapp-3a231",
+    "storage_bucket": "fooddeliveryapp-3a231.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650680933004:android:14a7f92954d887082079a9",
+        "android_client_info": {
+          "package_name": "com.example.pemesanan_makanan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYZkGztiezoO2You5YG-Ql9YQEm2qIIe8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650680933004:android:cab4296c92175a2c2079a9",
+        "android_client_info": {
+          "package_name": "com.foodzy.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYZkGztiezoO2You5YG-Ql9YQEm2qIIe8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
